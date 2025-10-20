@@ -1,0 +1,38 @@
+<div class="container">
+  <h2>Neue Instagram Nachricht erstellen</h2>
+
+  <form (ngSubmit)="submit()" class="form">
+    <label>
+      Bild-URL
+      <input type="text" [(ngModel)]="imageUrlValue" name="imageUrl" />
+    </label>
+
+    <label>
+      Bildunterschrift
+      <textarea rows="3" [(ngModel)]="captionValue" name="caption"></textarea>
+    </label>
+
+    <label>
+      Tags (kommagetrennt)
+      <input type="text" [(ngModel)]="tagsValue" name="tags" />
+    </label>
+
+    <label class="inline">
+      <input type="checkbox" [(ngModel)]="scheduledValue" name="scheduled" />
+      Später planen
+    </label>
+
+    <div class="actions">
+      <button type="submit">Post erstellen</button>
+    </div>
+  </form>
+
+  <section class="preview">
+    <h3>Vorschau</h3>
+    <div class="card">
+      <img *ngIf="preview.imageUrl" [src]="preview.imageUrl" alt="preview image" />
+      <p class="caption">{{ preview.caption }}</p>
+      <p class="tags">{{ preview.tags }}</p>
+    </div>
+  </section>
+</div>

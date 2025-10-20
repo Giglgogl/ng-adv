@@ -1,0 +1,47 @@
+.container {
+  max-width: 720px;
+  margin: 24px auto;
+  padding: 16px;
+}
+
+.form {
+  display: grid;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+label {
+  display: flex;
+  flex-direction: column;
+}
+
+.inline {
+  flex-direction: row;
+  align-items: center;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+}
+
+.preview .card {
+  border: 1px solid #ddd;
+  padding: 12px;
+}
+
+.preview img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.caption {
+  font-weight: 500;
+}
+
+.tags {
+  color: #666;
+  font-size: 0.9rem;
+}
